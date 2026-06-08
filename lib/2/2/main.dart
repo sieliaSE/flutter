@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'detail_page.dart';
+import 'hobby_page.dart';
 
 void main(){
   runApp(const MyApp());
@@ -99,8 +101,44 @@ class _ProfilePageState extends State<ProfilePage>{
               ),
             ),
             
-            const SizedBox(height: 40,),
+            const SizedBox(height: 30,),
 
+            //画面遷移のボタン
+            ElevatedButton.icon(
+              onPressed: (){
+                Navigator.push(context, 
+                MaterialPageRoute(builder: (context) => const DetailPage()),
+                );
+              }, 
+              icon: const Icon(Icons.arrow_forward),  //矢印のコード
+              label: const Text('もっと詳しい情報をみる'),
+              style: ElevatedButton.styleFrom(
+                foregroundColor: Colors.white,
+                backgroundColor: Colors.orange,
+                padding: const EdgeInsets.symmetric(horizontal: 20,vertical: 12),
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
+              ),
+              ),
+
+              const SizedBox(height: 30,),
+
+            ElevatedButton.icon(
+                onPressed:(){
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const HobbyPage()),
+                );
+              } ,
+              icon: const Icon(Icons.arrow_forward,),
+              label: const Text('趣味のページへ'),
+              style: ElevatedButton.styleFrom(
+                foregroundColor:Colors.white,
+                backgroundColor:Colors.green,
+                padding: const EdgeInsets.symmetric(horizontal:20,vertical:12),
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
+              ),
+              ),
+            
             //4.いいねのカウント表示
             if(likeCount >=10)...[
               //もし１０以上の時は赤丸
