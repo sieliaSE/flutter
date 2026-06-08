@@ -16,7 +16,7 @@ class HobbyPage extends StatelessWidget{
             const Icon(Icons.directions_run, size: 80,color: Colors.blue,), //ランニングのアイコン（flutterが元から用意している
             const SizedBox(height: 20,),
             const Text(
-              '趣味：ランニング\nフルマラソン走りきる練習中！',
+              '趣味：ランニング\nフルマラソン走りきる練習中！',  //(\n)は改行の意味
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),

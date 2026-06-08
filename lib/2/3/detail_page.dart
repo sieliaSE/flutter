@@ -16,7 +16,7 @@ class DetailPage extends StatelessWidget{
             const Icon(Icons.school, size: 80,color: Colors.blue,), //学校のアイコン（flutterが元から用意している
             const SizedBox(height: 20,),
             const Text(
-              '所属：情報システム化\nITエンジニアになる！',
+              '所属：情報システム化\nITエンジニアになる！', //(\n)は改行の意味
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
